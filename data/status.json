@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-11-27T17:33:31Z",
+  "run_time": "2026-11-28T16:17:33Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 20,
-  "open": 9848,
-  "new_today": 70,
-  "removed_today": 171,
+  "days_with_success": 21,
+  "open": 9816,
+  "new_today": 17,
+  "removed_today": 56,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 766,
+      "count": 771,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
@@ -23,7 +23,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 161,
+      "count": 162,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -142,49 +142,49 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2056,
+      "count": 2053,
       "employer": "Capital One",
       "ats": "workday"
     },
     {
       "name": "blackrock",
       "ok": true,
-      "count": 287,
+      "count": 279,
       "employer": "BlackRock",
       "ats": "workday"
     },
     {
       "name": "mastercard",
       "ok": true,
-      "count": 660,
+      "count": 651,
       "employer": "Mastercard",
       "ats": "workday"
     },
     {
       "name": "statestreet",
       "ok": true,
-      "count": 1148,
+      "count": 1138,
       "employer": "State Street",
       "ats": "workday"
     },
     {
       "name": "fidelity",
       "ok": true,
-      "count": 852,
+      "count": 848,
       "employer": "Fidelity Investments",
       "ats": "workday"
     },
     {
       "name": "paypal",
       "ok": true,
-      "count": 379,
+      "count": 378,
       "employer": "PayPal",
       "ats": "workday"
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 955,
+      "count": 952,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
