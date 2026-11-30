@@ -1,22 +1,22 @@
 {
-  "run_time": "2026-11-29T16:24:49Z",
+  "run_time": "2026-11-30T20:24:40Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 22,
-  "open": 9754,
-  "new_today": 4,
-  "removed_today": 68,
+  "days_with_success": 23,
+  "open": 9344,
+  "new_today": 197,
+  "removed_today": 667,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 771,
+      "count": 765,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 257,
+      "count": 256,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
@@ -30,7 +30,7 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 262,
+      "count": 267,
       "employer": "Brex",
       "ats": "greenhouse"
     },
@@ -44,28 +44,28 @@
     {
       "name": "chime",
       "ok": true,
-      "count": 76,
+      "count": 77,
       "employer": "Chime",
       "ats": "greenhouse"
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 57,
+      "count": 60,
       "employer": "SoFi",
       "ats": "greenhouse"
     },
     {
       "name": "block",
       "ok": true,
-      "count": 183,
+      "count": 182,
       "employer": "Block",
       "ats": "greenhouse"
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 82,
+      "count": 81,
       "employer": "Carta",
       "ats": "greenhouse"
     },
@@ -79,21 +79,21 @@
     {
       "name": "janestreet",
       "ok": true,
-      "count": 219,
+      "count": 221,
       "employer": "Jane Street",
       "ats": "greenhouse"
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 200,
+      "count": 201,
       "employer": "Point72",
       "ats": "greenhouse"
     },
     {
       "name": "imc",
       "ok": true,
-      "count": 151,
+      "count": 149,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
@@ -114,14 +114,14 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 183,
+      "count": 182,
       "employer": "Ramp",
       "ats": "ashby"
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 144,
+      "count": 142,
       "employer": "Plaid",
       "ats": "ashby"
     },
@@ -135,63 +135,63 @@
     {
       "name": "polymarket",
       "ok": true,
-      "count": 33,
+      "count": 32,
       "employer": "Polymarket",
       "ats": "ashby"
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2053,
+      "count": 2027,
       "employer": "Capital One",
       "ats": "workday"
     },
     {
       "name": "blackrock",
       "ok": true,
-      "count": 267,
+      "count": 227,
       "employer": "BlackRock",
       "ats": "workday"
     },
     {
       "name": "mastercard",
       "ok": true,
-      "count": 647,
+      "count": 512,
       "employer": "Mastercard",
       "ats": "workday"
     },
     {
       "name": "statestreet",
       "ok": true,
-      "count": 1093,
+      "count": 924,
       "employer": "State Street",
       "ats": "workday"
     },
     {
       "name": "fidelity",
       "ok": true,
-      "count": 848,
+      "count": 840,
       "employer": "Fidelity Investments",
       "ats": "workday"
     },
     {
       "name": "paypal",
       "ok": true,
-      "count": 380,
+      "count": 378,
       "employer": "PayPal",
       "ats": "workday"
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 952,
+      "count": 917,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 413,
+      "count": 421,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
