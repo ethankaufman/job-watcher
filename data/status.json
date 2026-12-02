@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-30T20:24:40Z",
+  "run_time": "2026-12-02T04:46:47Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 23,
-  "open": 9344,
-  "new_today": 197,
-  "removed_today": 667,
+  "days_with_success": 24,
+  "open": 9365,
+  "new_today": 129,
+  "removed_today": 135,
   "sources": [
     {
       "name": "stripe",
@@ -16,182 +16,188 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 256,
+      "count": 260,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 162,
+      "count": 178,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 267,
+      "count": 271,
       "employer": "Brex",
       "ats": "greenhouse"
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 77,
+      "count": 79,
       "employer": "Chime",
       "ats": "greenhouse"
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 60,
+      "count": 61,
       "employer": "SoFi",
       "ats": "greenhouse"
     },
     {
       "name": "block",
       "ok": true,
-      "count": 182,
+      "count": 180,
       "employer": "Block",
       "ats": "greenhouse"
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 81,
+      "count": 80,
       "employer": "Carta",
       "ats": "greenhouse"
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 22,
+      "count": 21,
       "employer": "Betterment",
       "ats": "greenhouse"
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 221,
+      "count": 219,
       "employer": "Jane Street",
       "ats": "greenhouse"
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 201,
+      "count": 203,
       "employer": "Point72",
       "ats": "greenhouse"
     },
     {
       "name": "imc",
       "ok": true,
-      "count": 149,
+      "count": 148,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 19,
+      "count": 18,
       "employer": "Wealthfront",
       "ats": "lever"
     },
     {
       "name": "anchorage",
       "ok": true,
-      "count": 19,
+      "count": 18,
       "employer": "Anchorage Digital",
       "ats": "lever"
     },
     {
       "name": "ramp",
       "ok": true,
-      "count": 182,
+      "count": 181,
       "employer": "Ramp",
       "ats": "ashby"
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 142,
+      "count": 143,
       "employer": "Plaid",
       "ats": "ashby"
     },
     {
       "name": "kalshi",
       "ok": true,
-      "count": 43,
+      "count": 42,
       "employer": "Kalshi",
       "ats": "ashby"
     },
     {
       "name": "polymarket",
       "ok": true,
-      "count": 32,
+      "count": 33,
       "employer": "Polymarket",
       "ats": "ashby"
     },
     {
       "name": "capitalone",
-      "ok": true,
-      "count": 2027,
+      "ok": false,
+      "count": 0,
       "employer": "Capital One",
-      "ats": "workday"
+      "ats": "workday",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "blackrock",
-      "ok": true,
-      "count": 227,
+      "ok": false,
+      "count": 0,
       "employer": "BlackRock",
-      "ats": "workday"
+      "ats": "workday",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "mastercard",
-      "ok": true,
-      "count": 512,
+      "ok": false,
+      "count": 0,
       "employer": "Mastercard",
-      "ats": "workday"
+      "ats": "workday",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "statestreet",
-      "ok": true,
-      "count": 924,
+      "ok": false,
+      "count": 0,
       "employer": "State Street",
-      "ats": "workday"
+      "ats": "workday",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "fidelity",
-      "ok": true,
-      "count": 840,
+      "ok": false,
+      "count": 0,
       "employer": "Fidelity Investments",
-      "ats": "workday"
+      "ats": "workday",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "paypal",
-      "ok": true,
-      "count": 378,
+      "ok": false,
+      "count": 0,
       "employer": "PayPal",
-      "ats": "workday"
+      "ats": "workday",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 917,
+      "count": 924,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 421,
+      "count": 416,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
