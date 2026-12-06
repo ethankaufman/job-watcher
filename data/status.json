@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T16:28:16Z",
+  "run_time": "2026-12-06T16:28:47Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 27,
-  "open": 9336,
-  "new_today": 233,
-  "removed_today": 254,
+  "days_with_success": 28,
+  "open": 9335,
+  "new_today": 2,
+  "removed_today": 5,
   "sources": [
     {
       "name": "stripe",
@@ -23,21 +23,21 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 181,
+      "count": 179,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
     {
       "name": "brex",
       "ok": true,
-      "count": 262,
+      "count": 260,
       "employer": "Brex",
       "ats": "greenhouse"
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 225,
+      "count": 226,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2037,
+      "count": 2038,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -189,7 +189,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 913,
+      "count": 914,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
