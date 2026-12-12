@@ -1,22 +1,22 @@
 {
-  "run_time": "2026-12-12T00:39:50Z",
+  "run_time": "2026-12-12T23:14:44Z",
   "first_run_date": "2026-11-08",
   "days_with_success": 33,
-  "open": 9331,
-  "new_today": 104,
-  "removed_today": 102,
+  "open": 9304,
+  "new_today": 117,
+  "removed_today": 148,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 733,
+      "count": 732,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 244,
+      "count": 245,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
@@ -121,7 +121,7 @@
     {
       "name": "plaid",
       "ok": true,
-      "count": 141,
+      "count": 139,
       "employer": "Plaid",
       "ats": "ashby"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2080,
+      "count": 2077,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -188,11 +188,10 @@
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 873,
       "employer": "JPMorgan Chase",
-      "ats": "oracle",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "ats": "oracle"
     },
     {
       "name": "experian",
