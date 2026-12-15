@@ -1,22 +1,22 @@
 {
-  "run_time": "2026-12-13T22:58:46Z",
+  "run_time": "2026-12-15T03:53:58Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 34,
-  "open": 9301,
-  "new_today": 4,
-  "removed_today": 8,
+  "days_with_success": 35,
+  "open": 9291,
+  "new_today": 143,
+  "removed_today": 175,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 730,
+      "count": 735,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 245,
+      "count": 229,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
@@ -30,42 +30,42 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 288,
+      "count": 280,
       "employer": "Brex",
       "ats": "greenhouse"
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 222,
+      "count": 218,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 74,
+      "count": 76,
       "employer": "Chime",
       "ats": "greenhouse"
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 60,
+      "count": 62,
       "employer": "SoFi",
       "ats": "greenhouse"
     },
     {
       "name": "block",
       "ok": true,
-      "count": 186,
+      "count": 181,
       "employer": "Block",
       "ats": "greenhouse"
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 64,
+      "count": 63,
       "employer": "Carta",
       "ats": "greenhouse"
     },
@@ -79,21 +79,21 @@
     {
       "name": "janestreet",
       "ok": true,
-      "count": 220,
+      "count": 218,
       "employer": "Jane Street",
       "ats": "greenhouse"
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 199,
+      "count": 197,
       "employer": "Point72",
       "ats": "greenhouse"
     },
     {
       "name": "imc",
       "ok": true,
-      "count": 138,
+      "count": 140,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
@@ -114,35 +114,35 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 185,
+      "count": 187,
       "employer": "Ramp",
       "ats": "ashby"
     },
     {
       "name": "plaid",
       "ok": true,
-      "count": 139,
+      "count": 135,
       "employer": "Plaid",
       "ats": "ashby"
     },
     {
       "name": "kalshi",
       "ok": true,
-      "count": 45,
+      "count": 44,
       "employer": "Kalshi",
       "ats": "ashby"
     },
     {
       "name": "polymarket",
       "ok": true,
-      "count": 28,
+      "count": 27,
       "employer": "Polymarket",
       "ats": "ashby"
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2074,
+      "count": 2085,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -189,14 +189,14 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 874,
+      "count": 879,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 419,
+      "count": 424,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
