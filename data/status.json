@@ -1,29 +1,29 @@
 {
-  "run_time": "2026-12-17T14:29:44Z",
+  "run_time": "2026-12-18T14:08:53Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 37,
-  "open": 9277,
-  "new_today": 91,
-  "removed_today": 65,
+  "days_with_success": 38,
+  "open": 9241,
+  "new_today": 122,
+  "removed_today": 173,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 740,
+      "count": 741,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 225,
+      "count": 223,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 212,
+      "count": 214,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -37,35 +37,35 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 216,
+      "count": 215,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
     {
       "name": "chime",
       "ok": true,
-      "count": 77,
+      "count": 76,
       "employer": "Chime",
       "ats": "greenhouse"
     },
     {
       "name": "sofi",
       "ok": true,
-      "count": 64,
+      "count": 67,
       "employer": "SoFi",
       "ats": "greenhouse"
     },
     {
       "name": "block",
       "ok": true,
-      "count": 174,
+      "count": 171,
       "employer": "Block",
       "ats": "greenhouse"
     },
     {
       "name": "carta",
       "ok": true,
-      "count": 63,
+      "count": 62,
       "employer": "Carta",
       "ats": "greenhouse"
     },
@@ -79,7 +79,7 @@
     {
       "name": "janestreet",
       "ok": true,
-      "count": 217,
+      "count": 214,
       "employer": "Jane Street",
       "ats": "greenhouse"
     },
@@ -93,7 +93,7 @@
     {
       "name": "imc",
       "ok": true,
-      "count": 137,
+      "count": 135,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
@@ -114,7 +114,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 185,
+      "count": 183,
       "employer": "Ramp",
       "ats": "ashby"
     },
@@ -135,14 +135,14 @@
     {
       "name": "polymarket",
       "ok": true,
-      "count": 26,
+      "count": 25,
       "employer": "Polymarket",
       "ats": "ashby"
     },
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2079,
+      "count": 2062,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -197,7 +197,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 410,
+      "count": 401,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
