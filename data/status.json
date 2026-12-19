@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-18T14:08:53Z",
+  "run_time": "2026-12-19T13:25:47Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 38,
-  "open": 9241,
-  "new_today": 122,
-  "removed_today": 173,
+  "days_with_success": 39,
+  "open": 9226,
+  "new_today": 154,
+  "removed_today": 191,
   "sources": [
     {
       "name": "stripe",
@@ -16,7 +16,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 223,
+      "count": 221,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
@@ -30,14 +30,14 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 274,
+      "count": 283,
       "employer": "Brex",
       "ats": "greenhouse"
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 215,
+      "count": 219,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
@@ -58,7 +58,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 171,
+      "count": 178,
       "employer": "Block",
       "ats": "greenhouse"
     },
@@ -72,7 +72,7 @@
     {
       "name": "betterment",
       "ok": true,
-      "count": 19,
+      "count": 17,
       "employer": "Betterment",
       "ats": "greenhouse"
     },
@@ -86,7 +86,7 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 199,
+      "count": 200,
       "employer": "Point72",
       "ats": "greenhouse"
     },
@@ -100,7 +100,7 @@
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "employer": "Wealthfront",
       "ats": "lever"
     },
@@ -121,7 +121,7 @@
     {
       "name": "plaid",
       "ok": true,
-      "count": 133,
+      "count": 129,
       "employer": "Plaid",
       "ats": "ashby"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 2062,
+      "count": 2034,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -188,16 +188,15 @@
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 886,
       "employer": "JPMorgan Chase",
-      "ats": "oracle",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 401,
+      "count": 396,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
