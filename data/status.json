@@ -1,22 +1,22 @@
 {
-  "run_time": "2026-12-24T14:57:49Z",
+  "run_time": "2026-12-25T14:56:56Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 44,
-  "open": 9076,
-  "new_today": 27,
-  "removed_today": 64,
+  "days_with_success": 45,
+  "open": 9065,
+  "new_today": 20,
+  "removed_today": 32,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 724,
+      "count": 721,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 215,
+      "count": 214,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
@@ -30,14 +30,14 @@
     {
       "name": "brex",
       "ok": true,
-      "count": 278,
+      "count": 283,
       "employer": "Brex",
       "ats": "greenhouse"
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 203,
+      "count": 202,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
@@ -65,14 +65,14 @@
     {
       "name": "carta",
       "ok": true,
-      "count": 61,
+      "count": 60,
       "employer": "Carta",
       "ats": "greenhouse"
     },
     {
       "name": "betterment",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "employer": "Betterment",
       "ats": "greenhouse"
     },
@@ -86,7 +86,7 @@
     {
       "name": "point72",
       "ok": true,
-      "count": 197,
+      "count": 202,
       "employer": "Point72",
       "ats": "greenhouse"
     },
@@ -141,11 +141,10 @@
     },
     {
       "name": "capitalone",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 1976,
       "employer": "Capital One",
-      "ats": "workday",
-      "error": "ValueError: the board stopped after 1983 of 1984 postings"
+      "ats": "workday"
     },
     {
       "name": "blackrock",
