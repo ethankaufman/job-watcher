@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T14:56:56Z",
+  "run_time": "2026-12-26T14:20:01Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 45,
-  "open": 9065,
-  "new_today": 20,
-  "removed_today": 32,
+  "days_with_success": 46,
+  "open": 9062,
+  "new_today": 0,
+  "removed_today": 3,
   "sources": [
     {
       "name": "stripe",
@@ -23,7 +23,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1976,
+      "count": 1974,
       "employer": "Capital One",
       "ats": "workday"
     },
