@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T14:42:25Z",
+  "run_time": "2026-12-28T17:58:20Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 47,
-  "open": 9063,
-  "new_today": 0,
-  "removed_today": 0,
+  "days_with_success": 48,
+  "open": 9038,
+  "new_today": 35,
+  "removed_today": 67,
   "sources": [
     {
       "name": "stripe",
@@ -16,14 +16,14 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 214,
+      "count": 213,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -37,7 +37,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 202,
+      "count": 197,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
@@ -51,7 +51,7 @@
     {
       "name": "sofi",
       "ok": true,
-      "count": 70,
+      "count": 73,
       "employer": "SoFi",
       "ats": "greenhouse"
     },
@@ -93,7 +93,7 @@
     {
       "name": "imc",
       "ok": true,
-      "count": 141,
+      "count": 139,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1974,
+      "count": 1966,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -188,16 +188,15 @@
     },
     {
       "name": "jpmorgan",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 853,
       "employer": "JPMorgan Chase",
-      "ats": "oracle",
-      "error": "HTTPError: HTTP Error 302: Moved Temporarily"
+      "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 367,
+      "count": 370,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
