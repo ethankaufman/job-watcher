@@ -1,29 +1,29 @@
 {
-  "run_time": "2026-12-28T17:58:20Z",
+  "run_time": "2026-12-29T15:52:56Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 48,
-  "open": 9038,
-  "new_today": 35,
-  "removed_today": 67,
+  "days_with_success": 49,
+  "open": 9020,
+  "new_today": 23,
+  "removed_today": 47,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 721,
+      "count": 719,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 213,
+      "count": 211,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217,
+      "count": 214,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -51,14 +51,14 @@
     {
       "name": "sofi",
       "ok": true,
-      "count": 73,
+      "count": 75,
       "employer": "SoFi",
       "ats": "greenhouse"
     },
     {
       "name": "block",
       "ok": true,
-      "count": 174,
+      "count": 171,
       "employer": "Block",
       "ats": "greenhouse"
     },
@@ -93,14 +93,14 @@
     {
       "name": "imc",
       "ok": true,
-      "count": 139,
+      "count": 141,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
     {
       "name": "wealthfront",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "employer": "Wealthfront",
       "ats": "lever"
     },
@@ -121,7 +121,7 @@
     {
       "name": "plaid",
       "ok": true,
-      "count": 126,
+      "count": 125,
       "employer": "Plaid",
       "ats": "ashby"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1966,
+      "count": 1951,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -189,14 +189,14 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 853,
+      "count": 858,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 370,
+      "count": 368,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
