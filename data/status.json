@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-12-30T15:21:26Z",
+  "run_time": "2026-12-31T15:31:18Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 50,
-  "open": 9013,
-  "new_today": 32,
-  "removed_today": 44,
+  "days_with_success": 51,
+  "open": 8954,
+  "new_today": 13,
+  "removed_today": 77,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 720,
+      "count": 717,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
@@ -23,7 +23,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 219,
+      "count": 217,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -37,7 +37,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 199,
+      "count": 194,
       "employer": "Affirm",
       "ats": "greenhouse"
     },
@@ -58,7 +58,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 172,
+      "count": 173,
       "employer": "Block",
       "ats": "greenhouse"
     },
@@ -79,7 +79,7 @@
     {
       "name": "janestreet",
       "ok": true,
-      "count": 212,
+      "count": 213,
       "employer": "Jane Street",
       "ats": "greenhouse"
     },
@@ -93,7 +93,7 @@
     {
       "name": "imc",
       "ok": true,
-      "count": 142,
+      "count": 141,
       "employer": "IMC Trading",
       "ats": "greenhouse"
     },
@@ -114,7 +114,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 176,
+      "count": 175,
       "employer": "Ramp",
       "ats": "ashby"
     },
@@ -142,7 +142,7 @@
     {
       "name": "capitalone",
       "ok": true,
-      "count": 1952,
+      "count": 1932,
       "employer": "Capital One",
       "ats": "workday"
     },
@@ -189,14 +189,14 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 848,
+      "count": 820,
       "employer": "JPMorgan Chase",
       "ats": "oracle"
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 362,
+      "count": 361,
       "employer": "Experian",
       "ats": "smartrecruiters"
     }
