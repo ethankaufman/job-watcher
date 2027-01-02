@@ -1,29 +1,29 @@
 {
-  "run_time": "2027-01-01T15:56:09Z",
+  "run_time": "2027-01-02T14:41:25Z",
   "first_run_date": "2026-11-08",
-  "days_with_success": 52,
-  "open": 8924,
-  "new_today": 6,
-  "removed_today": 40,
+  "days_with_success": 53,
+  "open": 8925,
+  "new_today": 1,
+  "removed_today": 2,
   "sources": [
     {
       "name": "stripe",
       "ok": true,
-      "count": 717,
+      "count": 716,
       "employer": "Stripe",
       "ats": "greenhouse"
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 211,
+      "count": 210,
       "employer": "Coinbase",
       "ats": "greenhouse"
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 199,
+      "count": 201,
       "employer": "Robinhood",
       "ats": "greenhouse"
     },
@@ -58,7 +58,7 @@
     {
       "name": "block",
       "ok": true,
-      "count": 172,
+      "count": 173,
       "employer": "Block",
       "ats": "greenhouse"
     },
